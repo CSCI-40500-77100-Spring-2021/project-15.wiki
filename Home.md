@@ -8,3 +8,8 @@ Lucus loves being an athlete but decided to challenge himself by competing in th
 Lucas is a graduate student attending SUNY Oneonta. He is also a member of the Moutain Biking Club. Lucas and a couple of his teammates are staying in NYC for Spring Break. Since Lucas and his teammates are not used to biking in NYC. They want a fun, yet thorough experience. Essentially, they don’t want to feel like they don’t have experience biking in NYC. Lucas also wants to take pictures and share them with other bikers so he can make new friends and do biker meetups. He also heard that there’s a lot of biker theft in NYC and wants to be informed about the environments he’s biking in. 
 
 He made a post in a biker’s Facebook group that he’s apart of asking for resources. Some people told him to use Google; all of the bike shops and racks are there. Even though he is very tech-savvy and comfortable using Google, he wasn’t satisfied with this answer. Someone recommended that he download Zen Cycle. When he opens the app, he’ll see a map of all the bike shops, racks, and paths in NYC and there’s also a news feed where he can interact with other bikers, report stolen bikes and help other bikers locate them. 
+
+### User Stories
+1. As an athlete and college student, I want to meet other athletes who are also in college.
+2. As an athlete, I want to take and share pictures of challenging bike paths that I rode on and completed.
+3. As an athlete, I want to compete with other athletes by comparing miles biked in a digital environment.
