@@ -12,4 +12,4 @@ He made a post in a biker’s Facebook group that he’s apart of asking for res
 ### User Stories
 1. As an athlete and college student, I want to meet other athletes who are also in college.
 2. As an athlete, I want to take and share pictures of challenging bike paths that I rode on and completed.
-3. As an athlete, I want to compete with other athletes by comparing miles biked in a digital environment.
+3. As an athlete, I want to compete with other athletes in a digital environment by comparing the miles I biked to other bikers.
